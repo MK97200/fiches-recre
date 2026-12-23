@@ -1,6 +1,10 @@
 # Fiches Récré
 
-150 fiches d'activités à imprimer pour les enfants de 1 à 10 ans.
-Choisissez un thème (animaux, famille, lettres, chiffres…) et une tranche d'âge, puis imprimez les fiches en A4.
+Fiches d'activités gratuites à imprimer en A4, de la petite section au CM2 (et des fiches pour les tout-petits de 1 à 2 ans).
+Choisissez un thème (animaux, famille, lettres, chiffres…) et la classe de l'enfant : à chaque visite, une nouvelle série de 150 fiches est créée. Pilou, la mascotte, guide les parents et les enfants.
 
-Application web en un seul fichier (`index.html`), sans collecte de données.
+- Application en ligne : https://mk97200.github.io/fiches-recre/
+- Gratuite, sans inscription, sans publicité, sans collecte de données.
+- Installable (ordinateur, tablette, téléphone) et utilisable sans internet, ou téléchargeable en un seul fichier (`index.html`).
+
+Les carnets Fiches Récré, un par classe, seront bientôt disponibles sur Amazon.
