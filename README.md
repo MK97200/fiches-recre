@@ -7,4 +7,4 @@ Choisissez un thème (animaux, famille, lettres, chiffres…) et la classe de l'
 - Gratuite, sans inscription, sans publicité, sans collecte de données.
 - Installable (ordinateur, tablette, téléphone) et utilisable sans internet, ou téléchargeable en un seul fichier (`index.html`).
 
-Les carnets Fiches Récré, un par classe, seront bientôt disponibles sur Amazon.
+Les carnets Fiches Récré, un par classe de la petite section à la 3e, seront bientôt disponibles sur Amazon.

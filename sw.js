@@ -1,5 +1,5 @@
 /* Fiches Récré : fonctionne sans internet. Les fichiers sont gardés en cache et mis à jour en arrière-plan. */
-const CACHE = 'fiches-recre-v2';
+const CACHE = 'fiches-recre-v3';
 const FILES = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png', './apple-touch-icon.png'];
 
 self.addEventListener('install', e => {
